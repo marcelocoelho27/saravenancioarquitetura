@@ -1,0 +1,57 @@
+.hero-overlay {
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.72) 0%,
+    rgba(0, 0, 0, 0.45) 45%,
+    rgba(0, 0, 0, 0.15) 100%
+  );
+}
+
+.hero-image {
+  animation: zoomHero 18s ease-in-out infinite alternate;
+}
+
+@keyframes zoomHero {
+  from {
+    transform: scale(1);
+  }
+
+  to {
+    transform: scale(1.08);
+  }
+}
+
+.gold-line {
+  width: 90px;
+  height: 2px;
+  background: #c8a47d;
+}
+
+.hero-title {
+  line-height: .95;
+}
+
+.hero-button {
+  transition: .35s;
+}
+
+.hero-button:hover {
+  transform: translateY(-4px);
+}
+
+.scroll-indicator {
+  animation: scroll 2s infinite;
+}
+
+@keyframes scroll {
+
+  0%,
+  100% {
+    transform: translate(-50%, 0);
+  }
+
+  50% {
+    transform: translate(-50%, 12px);
+  }
+
+}
